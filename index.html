@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Hyun Nam - UI/UX Designer & Developer portfolio showcasing responsive web design and user experience projects">
+    <link rel="stylesheet" href="https://use.typekit.net/jez6yrx.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Hyun Nam - UI/UX Designer & Developer</title>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <button class="dark-mode-toggle" aria-label="Toggle dark mode">🌙</button>
+        </ul>
+    </nav>
+    <main id="main-content">
+        <section class="hero">
+            <img src="img/Mario & Luigi Superstar Saga.jpg" alt="Hyun Nam - UI/UX Designer" class="profile-img">
+            <h1 class="portfolio-title">Hi, I'm Hyun Nam</h1>
+            <p class="portfolio-bio">
+                UI/UX Designer & Frontend Developer currently based in Ann Arbor, MI. I create responsive, accessible
+                websites and lead creative projects at <span class="bold-color">Digital Innovation Lab</span>.
+            </p>
+            <a href="resume.html" class="button">View Resume</a>
+        </section>
+
+        <section class="projects-grid-container">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid__filter-bar">
+                <button class="filter-btn active" data-category="all">All Projects</button>
+                <button class="filter-btn" data-category="web">Web</button>
+                <button class="filter-btn" data-category="mobile">Mobile</button>
+            </div>
+            <div class="projects-grid">
+                </div>
+        </section>
+        
+        <footer>
+            <div class="footer-contact">
+                <span>👋 Get in touch at</span>
+                <span class="contact-email"><b>sgjnam@umich.edu</b></span>
+                <a href="contact.html" class="button">Contact Me</a>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="resume.html">Resume</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://linkedin.com/in/hyunnam" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://github.com/hyunnam" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </footer>
+    </main>
+
+    <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-label="Project Details Modal">
+        <div class="modal-content">
+            <div id="modalContent">
+                </div>
+        </div>
+    </div>
+    
+    <script src="js/main.js" type="module" defer></script>
+</body>
+
+</html>
